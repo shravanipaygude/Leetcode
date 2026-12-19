@@ -10,6 +10,7 @@
 | [0179-largest-number](https://github.com/shravanipaygude/Leetcode/tree/master/0179-largest-number) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/shravanipaygude/Leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [1331-rank-transform-of-an-array](https://github.com/shravanipaygude/Leetcode/tree/master/1331-rank-transform-of-an-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shravanipaygude/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/shravanipaygude/Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/shravanipaygude/Leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Hash Table
@@ -58,6 +59,7 @@
 | [0856-score-of-parentheses](https://github.com/shravanipaygude/Leetcode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/shravanipaygude/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/shravanipaygude/Leetcode/tree/master/1021-remove-outermost-parentheses) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shravanipaygude/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Simulation
 |  |
 | ------- |
@@ -67,6 +69,7 @@
 | ------- |
 | [0088-merge-sorted-array](https://github.com/shravanipaygude/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/shravanipaygude/Leetcode/tree/master/0202-happy-number) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shravanipaygude/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Greedy
 |  |
 | ------- |
